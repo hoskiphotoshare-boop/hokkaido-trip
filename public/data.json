@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-11-28T23:37:02.228594+00:00",
+  "last_updated_utc": "2026-11-29T06:00:03.057124+00:00",
   "currency": {
     "CAD_to_JPY": {
       "latest_rate": 112.0,
@@ -1142,28 +1142,100 @@
   },
   "resorts": {
     "Niseko Tokyu Grand Hirafu": {
-      "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=10)"
+      "temp_celsius": -4.8,
+      "24h_snowfall_cm": 5.04,
+      "base_depth_cm": 8,
+      "wind_speed_kmh": 15.0,
+      "visibility_meters": 9880.0,
+      "freezing_level_m": 40.0,
+      "cloud_cover_percent": 91,
+      "uv_index": 0.5,
+      "sunrise": "2026-11-29T06:45",
+      "sunset": "2026-11-29T16:05"
     },
     "Niseko Moiwa Ski Resort": {
-      "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=10)"
+      "temp_celsius": -4.8,
+      "24h_snowfall_cm": 5.04,
+      "base_depth_cm": 8,
+      "wind_speed_kmh": 15.0,
+      "visibility_meters": 9880.0,
+      "freezing_level_m": 30.0,
+      "cloud_cover_percent": 91,
+      "uv_index": 0.45,
+      "sunrise": "2026-11-29T06:45",
+      "sunset": "2026-11-29T16:05"
     },
     "Rusutsu Resort": {
-      "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=10)"
+      "temp_celsius": -4.1,
+      "24h_snowfall_cm": 2.87,
+      "base_depth_cm": 2,
+      "wind_speed_kmh": 18.1,
+      "visibility_meters": 9660.0,
+      "freezing_level_m": 70.0,
+      "cloud_cover_percent": 86,
+      "uv_index": 0.5,
+      "sunrise": "2026-11-29T06:44",
+      "sunset": "2026-11-29T16:04"
     },
     "Kiroro Snow World": {
-      "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=10)"
+      "temp_celsius": -5.5,
+      "24h_snowfall_cm": 3.01,
+      "base_depth_cm": 4,
+      "wind_speed_kmh": 19.1,
+      "visibility_meters": 27620.0,
+      "freezing_level_m": 210.0,
+      "cloud_cover_percent": 71,
+      "uv_index": 0.6,
+      "sunrise": "2026-11-29T06:45",
+      "sunset": "2026-11-29T16:03"
     },
     "Kamui Ski Links": {
-      "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=10)"
+      "temp_celsius": -2.7,
+      "24h_snowfall_cm": 2.31,
+      "base_depth_cm": 2,
+      "wind_speed_kmh": 17.7,
+      "visibility_meters": 9440.0,
+      "freezing_level_m": 10.0,
+      "cloud_cover_percent": 61,
+      "uv_index": 0.6,
+      "sunrise": "2026-11-29T06:42",
+      "sunset": "2026-11-29T15:55"
     },
     "Furano Ski Resort": {
-      "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=10)"
+      "temp_celsius": -6.7,
+      "24h_snowfall_cm": 1.4,
+      "base_depth_cm": 1,
+      "wind_speed_kmh": 20.1,
+      "visibility_meters": 27640.0,
+      "freezing_level_m": 170.0,
+      "cloud_cover_percent": 34,
+      "uv_index": 0.55,
+      "sunrise": "2026-11-29T06:40",
+      "sunset": "2026-11-29T15:57"
     },
     "Sapporo Teine": {
-      "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=10)"
+      "temp_celsius": -2.6,
+      "24h_snowfall_cm": 1.26,
+      "base_depth_cm": 1,
+      "wind_speed_kmh": 25.4,
+      "visibility_meters": 19360.0,
+      "freezing_level_m": 60.0,
+      "cloud_cover_percent": 29,
+      "uv_index": 0.65,
+      "sunrise": "2026-11-29T06:44",
+      "sunset": "2026-11-29T16:02"
     },
     "Sapporo Kokusai": {
-      "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=10)"
+      "temp_celsius": -7.7,
+      "24h_snowfall_cm": 2.52,
+      "base_depth_cm": 20,
+      "wind_speed_kmh": 19.8,
+      "visibility_meters": 20020.0,
+      "freezing_level_m": 210.0,
+      "cloud_cover_percent": 82,
+      "uv_index": 0.6,
+      "sunrise": "2026-11-29T06:44",
+      "sunset": "2026-11-29T16:03"
     }
   },
   "lift_status": {
