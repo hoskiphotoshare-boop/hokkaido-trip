@@ -1,13 +1,9 @@
 {
-  "last_updated_utc": "2026-12-03T14:37:52.085996+00:00",
+  "last_updated_utc": "2026-12-04T08:53:12.033037+00:00",
   "currency": {
     "CAD_to_JPY": {
-      "latest_rate": 113.18,
+      "latest_rate": 112.45,
       "6_month_history": [
-        {
-          "date": "2026-06-03",
-          "rate": 115.36
-        },
         {
           "date": "2026-06-04",
           "rate": 114.99
@@ -527,13 +523,13 @@
         {
           "date": "2026-12-02",
           "rate": 113.18
+        },
+        {
+          "date": "2026-12-03",
+          "rate": 112.45
         }
       ],
       "7_day_history": [
-        {
-          "date": "2026-11-24",
-          "rate": 111.03
-        },
         {
           "date": "2026-11-25",
           "rate": 111.74
@@ -557,16 +553,16 @@
         {
           "date": "2026-12-02",
           "rate": 113.18
+        },
+        {
+          "date": "2026-12-03",
+          "rate": 112.45
         }
       ]
     },
     "USD_to_JPY": {
-      "latest_rate": 161.36,
+      "latest_rate": 160.35,
       "6_month_history": [
-        {
-          "date": "2026-06-03",
-          "rate": 159.86
-        },
         {
           "date": "2026-06-04",
           "rate": 159.8
@@ -1086,13 +1082,13 @@
         {
           "date": "2026-12-02",
           "rate": 161.36
+        },
+        {
+          "date": "2026-12-03",
+          "rate": 160.35
         }
       ],
       "7_day_history": [
-        {
-          "date": "2026-11-24",
-          "rate": 159.07
-        },
         {
           "date": "2026-11-25",
           "rate": 159.32
@@ -1116,6 +1112,10 @@
         {
           "date": "2026-12-02",
           "rate": 161.36
+        },
+        {
+          "date": "2026-12-03",
+          "rate": 160.35
         }
       ]
     }
@@ -1124,8 +1124,7 @@
     "cts_airport_notices": "Normal operations. No emergency notices found.",
     "jr_hokkaido_trains": "Operations appear normal based on homepage check.",
     "road_trip_status": {
-      "error": "API Status 410",
-      "details": "<html lang=\"en\">\n<head>\n    <meta http-equiv=\"content-type\" content=\"text/html; charset=windows-1252\">\n    <title>Deprecated HeiGIT API URL</title>\n    <style>\n        body, html {\n            width: 100%;\n            height: 100%;\n            background-color: #21232a;\n            margin: 0;\n        }\n\n        body {\n            width: 100%;\n            height: 100%;\n            font-family: \"Open Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n            color: #CBCBCB;\n            text-align: center;\n            /*box-shadow: inset 0 0 100px rgba(0, 0, 0, .8);*/\n            line-height: 1.30;\n        }\n\n        .title {\n            font-size: 28pt;\n            padding-top: 50px;\n            padding-bottom: 50px;\n            font-weight: bold;\n            color: white;\n        }\n\n        h1 {\n            font-size: 28pt;\n            padding-top: 50px;\n            padding-bottom: 50px;\n            font-weight: bold;\n            color: white;\n        }\n\n        .content {\n            text-align: left;\n            padding-left: 30%;\n            padding-right: 30%;\n        }\n\n        .list {\n            padding-top: 10px;\n            padding-left: 10%;\n            padding-right: 10%;\n\t    padding-bottom: 30px;\n        }\n\n        .footer {\n            font-size: 12px;\n            text-align: center;\n            /*position: absolute;*/\n            width: 100%;\n            height: 60px;\n            bottom: 0;\n        }\n\n\tcode {\n\t    font-family: mono;\n\t    background: #cbcbcb;\n\t    color: rgb(181, 21, 43);\n\t    padding: 0 3px;\n\t    border-radius: .2rem;\n\t}\n\n        a {\n            color: rgb(181, 21, 43);\n            /*text-shadow: 0 1px 1px rgba(221, 51, 51, .5);*/\n            text-decoration: underline;\n\n\n        }\n\n\tli:first-of-type {\n\t    padding-top: 0px;\n\t}\n\n        li {\n            padding-top: 20px;\n        }\n\n\t.warning {\n\t\tpadding: 20px;\n\t\tbackground-color: #f44336; /* Red */\n\t\tcolor: white;\n\t\tmargin-bottom: 15px;\n\t}\n\n    </style>\n</head>\n<body>\n\t<div class=\"warning\">\n\t\tThe URL api.openrouteservice.org has been <a href=\"https://ask.openrouteservice.org/t/deprecating-api-openrouteservice-org-in-favour-of-api-heigit-org/7912\">deprecated since 2026-04-28</a>.\n\t\tAs of 2026-11-24, it is not available anymore.\n\n\t</div>\n\t<h1>410: GONE - where did api.openrouteservice.org go?</h1>\n\n\t<div class=\"content\">\n\t\t<p>In an ongoing effort of moving to a unified structure for all existing and future HeiGIT APIs, the URL <code>api.openrouteservice.org</code> has been <b>deprecated</b> in favour of <code>api.heigit.org</code>.</p>\n\n\t\t<p>All <b>technical details</b> can be found in <a href=\"https://ask.openrouteservice.org/t/deprecating-api-openrouteservice-org-in-favour-of-api-heigit-org/7912\">the corresponding ORS Ask-Forum entry</a>.</p>\n\n\t\t<p>You can find some <b>background on the changes</b> in the openrouteservice universe <a href=\"https://heigit.org/changes-in-the-openrouteservice-universe/\">on the HeiGIT Website</a>.</p>\n\n\t\t<p>Documentation on how to <b>use the new API</b> can be found here:</p>\n\n\t<ul class=\"list\">\n        <li><a href=\"https://openrouteservice.org/dev/#/api-docs\" target=\"_blank\">Interactive openrouteservice documentation</a> - full\n\t\t\tdocumentation of the openrouteservice API\n\t<li><a href=\"https://docs.ohsome.org/ohsome-api/\" target=\"_blank\">ohsome API docs</a> - full documentation\n\t    for HeiGIT's HTTP API for OpenStreetMap history statistics and extractions\n\t</li>\n\t<li><a href=\"https://api.heigit.org/docs/?urls.primaryName=ohsome+API\" target=\"_blank\">ohsome quality API docs</a> - HeiGIT's\n\t    HTTP API for OpenStreetMap data quality analysis\n\t</li>\n\t</ul>\n\n</div>\n<div class=\"footer\">\n\t&copy; 2024 - today HeiGIT gGmbH | Services developed by <a href=\"https://heigit.org/\" target=\"_blank\" style=\"\">HeiGIT gGmbH</a> | <a href=\"https://heigit.org/imprint\">Imprint</a> | <a href=\"https://heigit.org/privacy-policy\">Privacy Policy</a>\n</div>\n</body>\n<style type=\"text/css\"></style>\n</html>\n"
+      "error": "HTTPSConnectionPool(host='api.openrouteservice.org', port=443): Max retries exceeded with url: /v2/directions/driving-car (Caused by NewConnectionError(\"HTTPSConnection(host='api.openrouteservice.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
     },
     "daily_commutes": []
   },
@@ -1142,100 +1141,100 @@
   },
   "resorts": {
     "Niseko Tokyu Grand Hirafu": {
-      "temp_celsius": -3.2,
-      "24h_snowfall_cm": 16.66,
-      "base_depth_cm": 20,
-      "wind_speed_kmh": 15.9,
-      "visibility_meters": 16740.0,
-      "freezing_level_m": 180.0,
-      "cloud_cover_percent": 86,
+      "temp_celsius": -7.4,
+      "24h_snowfall_cm": 4.13,
+      "base_depth_cm": 17,
+      "wind_speed_kmh": 2.1,
+      "visibility_meters": 7380.0,
+      "freezing_level_m": 80.0,
+      "cloud_cover_percent": 99,
       "uv_index": 0.0,
-      "sunrise": "2026-12-03T06:50",
-      "sunset": "2026-12-03T16:03"
+      "sunrise": "2026-12-04T06:51",
+      "sunset": "2026-12-04T16:03"
     },
     "Niseko Moiwa Ski Resort": {
-      "temp_celsius": -3.2,
-      "24h_snowfall_cm": 16.66,
-      "base_depth_cm": 20,
-      "wind_speed_kmh": 15.9,
-      "visibility_meters": 16740.0,
-      "freezing_level_m": 170.0,
-      "cloud_cover_percent": 86,
+      "temp_celsius": -7.4,
+      "24h_snowfall_cm": 4.13,
+      "base_depth_cm": 17,
+      "wind_speed_kmh": 2.1,
+      "visibility_meters": 7380.0,
+      "freezing_level_m": 80.0,
+      "cloud_cover_percent": 99,
       "uv_index": 0.0,
-      "sunrise": "2026-12-03T06:50",
-      "sunset": "2026-12-03T16:03"
+      "sunrise": "2026-12-04T06:51",
+      "sunset": "2026-12-04T16:03"
     },
     "Rusutsu Resort": {
-      "temp_celsius": -2.7,
-      "24h_snowfall_cm": 12.04,
-      "base_depth_cm": 9,
-      "wind_speed_kmh": 18.0,
-      "visibility_meters": 9960.0,
-      "freezing_level_m": 210.0,
-      "cloud_cover_percent": 78,
+      "temp_celsius": -3.8,
+      "24h_snowfall_cm": 2.66,
+      "base_depth_cm": 5,
+      "wind_speed_kmh": 5.6,
+      "visibility_meters": 22220.0,
+      "freezing_level_m": 160.0,
+      "cloud_cover_percent": 94,
       "uv_index": 0.0,
-      "sunrise": "2026-12-03T06:48",
-      "sunset": "2026-12-03T16:03"
+      "sunrise": "2026-12-04T06:49",
+      "sunset": "2026-12-04T16:03"
     },
     "Kiroro Snow World": {
-      "temp_celsius": -4.1,
-      "24h_snowfall_cm": 20.16,
-      "base_depth_cm": 19,
-      "wind_speed_kmh": 22.7,
-      "visibility_meters": 8400.0,
-      "freezing_level_m": 370.0,
-      "cloud_cover_percent": 61,
+      "temp_celsius": -4.8,
+      "24h_snowfall_cm": 3.43,
+      "base_depth_cm": 15,
+      "wind_speed_kmh": 11.4,
+      "visibility_meters": 2040.0,
+      "freezing_level_m": 300.0,
+      "cloud_cover_percent": 92,
       "uv_index": 0.0,
-      "sunrise": "2026-12-03T06:49",
-      "sunset": "2026-12-03T16:01"
+      "sunrise": "2026-12-04T06:50",
+      "sunset": "2026-12-04T16:01"
     },
     "Kamui Ski Links": {
-      "temp_celsius": -4.4,
-      "24h_snowfall_cm": 11.83,
-      "base_depth_cm": 11,
-      "wind_speed_kmh": 9.1,
-      "visibility_meters": 10220.0,
-      "freezing_level_m": 60.0,
-      "cloud_cover_percent": 73,
+      "temp_celsius": -4.2,
+      "24h_snowfall_cm": 2.1,
+      "base_depth_cm": 17,
+      "wind_speed_kmh": 9.7,
+      "visibility_meters": 15180.0,
+      "freezing_level_m": -80.0,
+      "cloud_cover_percent": 97,
       "uv_index": 0.0,
-      "sunrise": "2026-12-03T06:46",
-      "sunset": "2026-12-03T15:54"
+      "sunrise": "2026-12-04T06:47",
+      "sunset": "2026-12-04T15:53"
     },
     "Furano Ski Resort": {
-      "temp_celsius": -5.3,
-      "24h_snowfall_cm": 17.08,
-      "base_depth_cm": 19,
-      "wind_speed_kmh": 12.6,
-      "visibility_meters": 2320.0,
-      "freezing_level_m": 260.0,
+      "temp_celsius": -7.7,
+      "24h_snowfall_cm": 4.27,
+      "base_depth_cm": 26,
+      "wind_speed_kmh": 4.9,
+      "visibility_meters": 3220.0,
+      "freezing_level_m": 100.0,
       "cloud_cover_percent": 100,
       "uv_index": 0.0,
-      "sunrise": "2026-12-03T06:44",
-      "sunset": "2026-12-03T15:55"
+      "sunrise": "2026-12-04T06:45",
+      "sunset": "2026-12-04T15:55"
     },
     "Sapporo Teine": {
-      "temp_celsius": -0.5,
-      "24h_snowfall_cm": 8.68,
-      "base_depth_cm": 11,
-      "wind_speed_kmh": 32.7,
-      "visibility_meters": 13320.0,
-      "freezing_level_m": 210.0,
-      "cloud_cover_percent": 79,
+      "temp_celsius": -3.4,
+      "24h_snowfall_cm": 3.22,
+      "base_depth_cm": 7,
+      "wind_speed_kmh": 3.1,
+      "visibility_meters": 6140.0,
+      "freezing_level_m": 190.0,
+      "cloud_cover_percent": 84,
       "uv_index": 0.0,
-      "sunrise": "2026-12-03T06:48",
-      "sunset": "2026-12-03T16:00"
+      "sunrise": "2026-12-04T06:49",
+      "sunset": "2026-12-04T16:00"
     },
     "Sapporo Kokusai": {
-      "temp_celsius": -6.3,
-      "24h_snowfall_cm": 22.26,
-      "base_depth_cm": 50,
-      "wind_speed_kmh": 20.5,
-      "visibility_meters": 5340.0,
-      "freezing_level_m": 370.0,
-      "cloud_cover_percent": 76,
+      "temp_celsius": -8.1,
+      "24h_snowfall_cm": 4.2,
+      "base_depth_cm": 45,
+      "wind_speed_kmh": 11.0,
+      "visibility_meters": 580.0,
+      "freezing_level_m": 300.0,
+      "cloud_cover_percent": 98,
       "uv_index": 0.0,
-      "sunrise": "2026-12-03T06:49",
-      "sunset": "2026-12-03T16:01"
+      "sunrise": "2026-12-04T06:50",
+      "sunset": "2026-12-04T16:01"
     }
   },
   "lift_status": {
