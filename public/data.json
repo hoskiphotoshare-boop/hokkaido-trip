@@ -1,8 +1,8 @@
 {
-  "last_updated_utc": "2026-12-17T12:31:41.611880+00:00",
+  "last_updated_utc": "2026-12-17T18:51:25.721553+00:00",
   "currency": {
     "CAD_to_JPY": {
-      "latest_rate": 112.17,
+      "latest_rate": 111.64,
       "6_month_history": [
         {
           "date": "2026-06-17",
@@ -527,13 +527,13 @@
         {
           "date": "2026-12-16",
           "rate": 112.17
+        },
+        {
+          "date": "2026-12-17",
+          "rate": 111.64
         }
       ],
       "7_day_history": [
-        {
-          "date": "2026-12-08",
-          "rate": 112.64
-        },
         {
           "date": "2026-12-09",
           "rate": 113.21
@@ -557,11 +557,15 @@
         {
           "date": "2026-12-16",
           "rate": 112.17
+        },
+        {
+          "date": "2026-12-17",
+          "rate": 111.64
         }
       ]
     },
     "USD_to_JPY": {
-      "latest_rate": 162.01,
+      "latest_rate": 161.19,
       "6_month_history": [
         {
           "date": "2026-06-17",
@@ -1086,13 +1090,13 @@
         {
           "date": "2026-12-16",
           "rate": 162.01
+        },
+        {
+          "date": "2026-12-17",
+          "rate": 161.19
         }
       ],
       "7_day_history": [
-        {
-          "date": "2026-12-08",
-          "rate": 160.66
-        },
         {
           "date": "2026-12-09",
           "rate": 161.19
@@ -1116,6 +1120,10 @@
         {
           "date": "2026-12-16",
           "rate": 162.01
+        },
+        {
+          "date": "2026-12-17",
+          "rate": 161.19
         }
       ]
     }
@@ -1142,100 +1150,100 @@
   },
   "resorts": {
     "Niseko Tokyu Grand Hirafu": {
-      "temp_celsius": 0.6,
-      "24h_snowfall_cm": 1.96,
-      "base_depth_cm": 26,
-      "wind_speed_kmh": 3.0,
-      "visibility_meters": 1600.0,
-      "freezing_level_m": 730.0,
+      "temp_celsius": 0.4,
+      "24h_snowfall_cm": 11.55,
+      "base_depth_cm": 30,
+      "wind_speed_kmh": 3.8,
+      "visibility_meters": 1080.0,
+      "freezing_level_m": 400.0,
       "cloud_cover_percent": 100,
       "uv_index": 0.0,
-      "sunrise": "2026-12-17T07:02",
-      "sunset": "2026-12-17T16:04"
+      "sunrise": "2026-12-18T07:02",
+      "sunset": "2026-12-18T16:04"
     },
     "Niseko Moiwa Ski Resort": {
-      "temp_celsius": 0.6,
-      "24h_snowfall_cm": 1.96,
-      "base_depth_cm": 26,
-      "wind_speed_kmh": 3.0,
-      "visibility_meters": 1600.0,
-      "freezing_level_m": 720.0,
+      "temp_celsius": 0.4,
+      "24h_snowfall_cm": 11.55,
+      "base_depth_cm": 30,
+      "wind_speed_kmh": 3.8,
+      "visibility_meters": 1080.0,
+      "freezing_level_m": 420.0,
       "cloud_cover_percent": 100,
       "uv_index": 0.0,
-      "sunrise": "2026-12-17T07:02",
-      "sunset": "2026-12-17T16:04"
+      "sunrise": "2026-12-18T07:02",
+      "sunset": "2026-12-18T16:04"
     },
     "Rusutsu Resort": {
-      "temp_celsius": 0.5,
-      "24h_snowfall_cm": 0.7,
-      "base_depth_cm": 17,
-      "wind_speed_kmh": 2.2,
-      "visibility_meters": 4860.0,
-      "freezing_level_m": 770.0,
+      "temp_celsius": 0.0,
+      "24h_snowfall_cm": 6.09,
+      "base_depth_cm": 18,
+      "wind_speed_kmh": 1.4,
+      "visibility_meters": 3580.0,
+      "freezing_level_m": 500.0,
       "cloud_cover_percent": 100,
       "uv_index": 0.0,
-      "sunrise": "2026-12-17T07:00",
-      "sunset": "2026-12-17T16:03"
+      "sunrise": "2026-12-18T07:01",
+      "sunset": "2026-12-18T16:04"
     },
     "Kiroro Snow World": {
-      "temp_celsius": -0.4,
-      "24h_snowfall_cm": 1.05,
-      "base_depth_cm": 47,
-      "wind_speed_kmh": 1.8,
-      "visibility_meters": 4540.0,
-      "freezing_level_m": 720.0,
+      "temp_celsius": -1.0,
+      "24h_snowfall_cm": 6.79,
+      "base_depth_cm": 50,
+      "wind_speed_kmh": 8.1,
+      "visibility_meters": 2840.0,
+      "freezing_level_m": 590.0,
       "cloud_cover_percent": 100,
       "uv_index": 0.0,
-      "sunrise": "2026-12-17T07:01",
-      "sunset": "2026-12-17T16:02"
+      "sunrise": "2026-12-18T07:02",
+      "sunset": "2026-12-18T16:02"
     },
     "Kamui Ski Links": {
-      "temp_celsius": -2.8,
-      "24h_snowfall_cm": 1.19,
-      "base_depth_cm": 9,
-      "wind_speed_kmh": 3.3,
-      "visibility_meters": 13380.0,
-      "freezing_level_m": 30.0,
+      "temp_celsius": -3.1,
+      "24h_snowfall_cm": 4.97,
+      "base_depth_cm": 11,
+      "wind_speed_kmh": 1.5,
+      "visibility_meters": 4480.0,
+      "freezing_level_m": 0.0,
       "cloud_cover_percent": 100,
       "uv_index": 0.0,
-      "sunrise": "2026-12-17T06:58",
-      "sunset": "2026-12-17T15:54"
+      "sunrise": "2026-12-18T06:59",
+      "sunset": "2026-12-18T15:54"
     },
     "Furano Ski Resort": {
-      "temp_celsius": -4.7,
-      "24h_snowfall_cm": 1.75,
-      "base_depth_cm": 26,
-      "wind_speed_kmh": 1.5,
-      "visibility_meters": 19560.0,
+      "temp_celsius": -4.0,
+      "24h_snowfall_cm": 5.81,
+      "base_depth_cm": 27,
+      "wind_speed_kmh": 3.7,
+      "visibility_meters": 2320.0,
       "freezing_level_m": 270.0,
-      "cloud_cover_percent": 70,
+      "cloud_cover_percent": 100,
       "uv_index": 0.0,
-      "sunrise": "2026-12-17T06:56",
-      "sunset": "2026-12-17T15:56"
+      "sunrise": "2026-12-18T06:57",
+      "sunset": "2026-12-18T15:56"
     },
     "Sapporo Teine": {
-      "temp_celsius": 0.0,
-      "24h_snowfall_cm": 0.28,
-      "base_depth_cm": 39,
-      "wind_speed_kmh": 3.1,
-      "visibility_meters": 9080.0,
-      "freezing_level_m": 670.0,
+      "temp_celsius": -0.0,
+      "24h_snowfall_cm": 0.14,
+      "base_depth_cm": 40,
+      "wind_speed_kmh": 0.4,
+      "visibility_meters": 3360.0,
+      "freezing_level_m": 410.0,
       "cloud_cover_percent": 100,
       "uv_index": 0.0,
-      "sunrise": "2026-12-17T07:00",
-      "sunset": "2026-12-17T16:01"
+      "sunrise": "2026-12-18T07:01",
+      "sunset": "2026-12-18T16:01"
     },
     "Sapporo Kokusai": {
-      "temp_celsius": -2.2,
-      "24h_snowfall_cm": 1.68,
-      "base_depth_cm": 60,
-      "wind_speed_kmh": 1.2,
-      "visibility_meters": 3940.0,
-      "freezing_level_m": 720.0,
+      "temp_celsius": -2.6,
+      "24h_snowfall_cm": 8.54,
+      "base_depth_cm": 64,
+      "wind_speed_kmh": 5.5,
+      "visibility_meters": 840.0,
+      "freezing_level_m": 590.0,
       "cloud_cover_percent": 100,
       "uv_index": 0.0,
-      "sunrise": "2026-12-17T07:01",
-      "sunset": "2026-12-17T16:02"
+      "sunrise": "2026-12-18T07:02",
+      "sunset": "2026-12-18T16:02"
     }
   },
   "lift_status": {
