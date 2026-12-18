@@ -1,14 +1,571 @@
 {
-  "last_updated_utc": "2026-12-18T18:40:39.674543+00:00",
+  "last_updated_utc": "2026-12-18T23:23:58.507889+00:00",
   "currency": {
     "CAD_to_JPY": {
       "latest_rate": 111.87,
-      "6_month_history": [],
-      "7_day_history": [],
-      "error": "HTTPSConnectionPool(host='api.frankfurter.dev', port=443): Read timed out. (read timeout=15)"
+      "6_month_history": [
+        {
+          "date": "2026-06-18",
+          "rate": 113.93
+        },
+        {
+          "date": "2026-06-19",
+          "rate": 113.93
+        },
+        {
+          "date": "2026-06-22",
+          "rate": 114.24
+        },
+        {
+          "date": "2026-06-23",
+          "rate": 113.86
+        },
+        {
+          "date": "2026-06-24",
+          "rate": 113.6
+        },
+        {
+          "date": "2026-06-25",
+          "rate": 113.66
+        },
+        {
+          "date": "2026-06-26",
+          "rate": 113.98
+        },
+        {
+          "date": "2026-06-29",
+          "rate": 113.96
+        },
+        {
+          "date": "2026-06-30",
+          "rate": 114.11
+        },
+        {
+          "date": "2026-07-01",
+          "rate": 114.39
+        },
+        {
+          "date": "2026-07-02",
+          "rate": 113.68
+        },
+        {
+          "date": "2026-07-03",
+          "rate": 113.47
+        },
+        {
+          "date": "2026-07-06",
+          "rate": 114.14
+        },
+        {
+          "date": "2026-07-07",
+          "rate": 113.87
+        },
+        {
+          "date": "2026-07-08",
+          "rate": 114.55
+        },
+        {
+          "date": "2026-07-09",
+          "rate": 114.63
+        },
+        {
+          "date": "2026-07-10",
+          "rate": 114.37
+        },
+        {
+          "date": "2026-07-13",
+          "rate": 114.71
+        },
+        {
+          "date": "2026-07-14",
+          "rate": 114.95
+        },
+        {
+          "date": "2026-07-15",
+          "rate": 115.38
+        },
+        {
+          "date": "2026-07-16",
+          "rate": 115.65
+        },
+        {
+          "date": "2026-07-17",
+          "rate": 115.78
+        },
+        {
+          "date": "2026-07-20",
+          "rate": 115.73
+        },
+        {
+          "date": "2026-07-21",
+          "rate": 115.64
+        },
+        {
+          "date": "2026-07-22",
+          "rate": 115.76
+        },
+        {
+          "date": "2026-07-23",
+          "rate": 116.15
+        },
+        {
+          "date": "2026-07-24",
+          "rate": 116.3
+        },
+        {
+          "date": "2026-07-27",
+          "rate": 116.02
+        },
+        {
+          "date": "2026-07-28",
+          "rate": 116.19
+        },
+        {
+          "date": "2026-07-29",
+          "rate": 116.05
+        },
+        {
+          "date": "2026-07-30",
+          "rate": 116.01
+        },
+        {
+          "date": "2026-07-31",
+          "rate": 114.12
+        },
+        {
+          "date": "2026-08-03",
+          "rate": 111.69
+        },
+        {
+          "date": "2026-08-04",
+          "rate": 111.95
+        },
+        {
+          "date": "2026-08-05",
+          "rate": 112.19
+        },
+        {
+          "date": "2026-08-06",
+          "rate": 112.76
+        },
+        {
+          "date": "2026-08-07",
+          "rate": 113.02
+        },
+        {
+          "date": "2026-08-10",
+          "rate": 113.8
+        },
+        {
+          "date": "2026-08-11",
+          "rate": 114.23
+        },
+        {
+          "date": "2026-08-12",
+          "rate": 114.24
+        },
+        {
+          "date": "2026-08-13",
+          "rate": 114.22
+        },
+        {
+          "date": "2026-08-14",
+          "rate": 114.61
+        },
+        {
+          "date": "2026-08-17",
+          "rate": 114.89
+        },
+        {
+          "date": "2026-08-18",
+          "rate": 115.11
+        },
+        {
+          "date": "2026-08-19",
+          "rate": 114.69
+        },
+        {
+          "date": "2026-08-20",
+          "rate": 115.29
+        },
+        {
+          "date": "2026-08-21",
+          "rate": 115.5
+        },
+        {
+          "date": "2026-08-24",
+          "rate": 114.89
+        },
+        {
+          "date": "2026-08-25",
+          "rate": 114.89
+        },
+        {
+          "date": "2026-08-26",
+          "rate": 114.75
+        },
+        {
+          "date": "2026-08-27",
+          "rate": 114.92
+        },
+        {
+          "date": "2026-08-28",
+          "rate": 115.26
+        },
+        {
+          "date": "2026-08-31",
+          "rate": 115.03
+        },
+        {
+          "date": "2026-09-01",
+          "rate": 115.33
+        },
+        {
+          "date": "2026-09-02",
+          "rate": 114.61
+        },
+        {
+          "date": "2026-09-03",
+          "rate": 113.12
+        },
+        {
+          "date": "2026-09-04",
+          "rate": 113.22
+        },
+        {
+          "date": "2026-09-07",
+          "rate": 111.97
+        },
+        {
+          "date": "2026-09-08",
+          "rate": 111.77
+        },
+        {
+          "date": "2026-09-09",
+          "rate": 111.32
+        },
+        {
+          "date": "2026-09-10",
+          "rate": 111.59
+        },
+        {
+          "date": "2026-09-11",
+          "rate": 111.16
+        },
+        {
+          "date": "2026-09-14",
+          "rate": 111.29
+        },
+        {
+          "date": "2026-09-15",
+          "rate": 111.36
+        },
+        {
+          "date": "2026-09-16",
+          "rate": 111.23
+        },
+        {
+          "date": "2026-09-17",
+          "rate": 111.25
+        },
+        {
+          "date": "2026-09-18",
+          "rate": 112.69
+        },
+        {
+          "date": "2026-09-21",
+          "rate": 112.3
+        },
+        {
+          "date": "2026-09-22",
+          "rate": 111.91
+        },
+        {
+          "date": "2026-09-23",
+          "rate": 112.09
+        },
+        {
+          "date": "2026-09-24",
+          "rate": 112.53
+        },
+        {
+          "date": "2026-09-25",
+          "rate": 111.43
+        },
+        {
+          "date": "2026-09-28",
+          "rate": 110.75
+        },
+        {
+          "date": "2026-09-29",
+          "rate": 110.81
+        },
+        {
+          "date": "2026-09-30",
+          "rate": 110.69
+        },
+        {
+          "date": "2026-10-01",
+          "rate": 110.9
+        },
+        {
+          "date": "2026-10-02",
+          "rate": 110.73
+        },
+        {
+          "date": "2026-10-05",
+          "rate": 111.02
+        },
+        {
+          "date": "2026-10-06",
+          "rate": 110.94
+        },
+        {
+          "date": "2026-10-07",
+          "rate": 111.01
+        },
+        {
+          "date": "2026-10-08",
+          "rate": 110.98
+        },
+        {
+          "date": "2026-10-09",
+          "rate": 111.24
+        },
+        {
+          "date": "2026-10-12",
+          "rate": 111.21
+        },
+        {
+          "date": "2026-10-13",
+          "rate": 111.03
+        },
+        {
+          "date": "2026-10-14",
+          "rate": 111.44
+        },
+        {
+          "date": "2026-10-15",
+          "rate": 111.2
+        },
+        {
+          "date": "2026-10-16",
+          "rate": 111.59
+        },
+        {
+          "date": "2026-10-19",
+          "rate": 112.44
+        },
+        {
+          "date": "2026-10-20",
+          "rate": 112.54
+        },
+        {
+          "date": "2026-10-21",
+          "rate": 112.4
+        },
+        {
+          "date": "2026-10-22",
+          "rate": 111.9
+        },
+        {
+          "date": "2026-10-23",
+          "rate": 112.04
+        },
+        {
+          "date": "2026-10-26",
+          "rate": 112.23
+        },
+        {
+          "date": "2026-10-27",
+          "rate": 112.54
+        },
+        {
+          "date": "2026-10-28",
+          "rate": 112.46
+        },
+        {
+          "date": "2026-10-29",
+          "rate": 112.94
+        },
+        {
+          "date": "2026-10-30",
+          "rate": 112.57
+        },
+        {
+          "date": "2026-11-02",
+          "rate": 113.0
+        },
+        {
+          "date": "2026-11-03",
+          "rate": 113.26
+        },
+        {
+          "date": "2026-11-04",
+          "rate": 113.56
+        },
+        {
+          "date": "2026-11-05",
+          "rate": 113.46
+        },
+        {
+          "date": "2026-11-06",
+          "rate": 112.56
+        },
+        {
+          "date": "2026-11-09",
+          "rate": 112.0
+        },
+        {
+          "date": "2026-11-10",
+          "rate": 111.9
+        },
+        {
+          "date": "2026-11-11",
+          "rate": 111.86
+        },
+        {
+          "date": "2026-11-12",
+          "rate": 112.08
+        },
+        {
+          "date": "2026-11-13",
+          "rate": 112.22
+        },
+        {
+          "date": "2026-11-16",
+          "rate": 111.72
+        },
+        {
+          "date": "2026-11-17",
+          "rate": 111.47
+        },
+        {
+          "date": "2026-11-18",
+          "rate": 111.44
+        },
+        {
+          "date": "2026-11-19",
+          "rate": 111.86
+        },
+        {
+          "date": "2026-11-20",
+          "rate": 110.89
+        },
+        {
+          "date": "2026-11-23",
+          "rate": 110.76
+        },
+        {
+          "date": "2026-11-24",
+          "rate": 111.03
+        },
+        {
+          "date": "2026-11-25",
+          "rate": 111.74
+        },
+        {
+          "date": "2026-11-26",
+          "rate": 111.92
+        },
+        {
+          "date": "2026-11-27",
+          "rate": 112.0
+        },
+        {
+          "date": "2026-11-30",
+          "rate": 111.81
+        },
+        {
+          "date": "2026-12-01",
+          "rate": 112.14
+        },
+        {
+          "date": "2026-12-02",
+          "rate": 113.18
+        },
+        {
+          "date": "2026-12-03",
+          "rate": 112.45
+        },
+        {
+          "date": "2026-12-04",
+          "rate": 112.87
+        },
+        {
+          "date": "2026-12-07",
+          "rate": 112.84
+        },
+        {
+          "date": "2026-12-08",
+          "rate": 112.64
+        },
+        {
+          "date": "2026-12-09",
+          "rate": 113.21
+        },
+        {
+          "date": "2026-12-10",
+          "rate": 112.67
+        },
+        {
+          "date": "2026-12-11",
+          "rate": 112.36
+        },
+        {
+          "date": "2026-12-14",
+          "rate": 112.25
+        },
+        {
+          "date": "2026-12-15",
+          "rate": 112.28
+        },
+        {
+          "date": "2026-12-16",
+          "rate": 112.17
+        },
+        {
+          "date": "2026-12-17",
+          "rate": 111.64
+        },
+        {
+          "date": "2026-12-18",
+          "rate": 111.87
+        }
+      ],
+      "7_day_history": [
+        {
+          "date": "2026-12-10",
+          "rate": 112.67
+        },
+        {
+          "date": "2026-12-11",
+          "rate": 112.36
+        },
+        {
+          "date": "2026-12-14",
+          "rate": 112.25
+        },
+        {
+          "date": "2026-12-15",
+          "rate": 112.28
+        },
+        {
+          "date": "2026-12-16",
+          "rate": 112.17
+        },
+        {
+          "date": "2026-12-17",
+          "rate": 111.64
+        },
+        {
+          "date": "2026-12-18",
+          "rate": 111.87
+        }
+      ]
     },
     "USD_to_JPY": {
-      "latest_rate": 161.19,
+      "latest_rate": 161.5,
       "6_month_history": [
         {
           "date": "2026-06-18",
@@ -588,103 +1145,103 @@
       "magnitude": "7.4",
       "max_seismic_intensity": ""
     },
-    "niseko_avalanche_bulletin": "ニセコ雪崩情報 第7号\n\nNiseko Avalanche Information No.7\n\nFriday 18/12/2026 金曜日\n\n山麓0度降雪15cm風弱く視界不良　日本海弁慶岬北東8m　神威岬風よわく気圧1004hPa　見返りライブカメラ西北西2.5m気温-3度　他測器未設置データなし、\n\n山麓は昨夜半から湿雪降雪15cm、今後気圧配置は強い冬型となり標高800m以上は雪庇ふきだまりが急激に発達する。観測から全体の雪崩リスクは低いが今後高まる見込み。昨シーズン最後の雪崩情報にも書いたがピットチェックと弱層判断だけで事故は防げない。事故防止には雪の降り方に注目したほうが良い。旧雪上の多量の降雪は自らの重さを支えきれず弱層破断ではなく弱線破断する。強風の悪天候時に安易な判断で危険な斜面を滑ってはならない。ゲレンデの圧雪は良いが光がなく凹凸が見えない。暴走してはならない。この情報はニセコのコース外滑走の安全のために出されている。ニセコルールの尊重を。\n\nMoiwa base 6am: 0℃, 15cm new snow, light winds, poor visibility. Coastal data: Benkei Cape NE8m/s, Kamui Cape light winds, 1004hPa. Mikaeri live camera: -3°C, WNW 2.5m/s Other locations – data n/a.\n\n15cm of wet snow has fallen at the base since midnight. A strong winter weather pattern is expected to develop and above 800m, cornices and snow drift accumulations will develop rapidly. From observations, the overall avalanche risk is low, but it is expected to increase. As written in the final avalanche information of last season, accidents cannot be prevented by pit checks and weak-layer assessments alone.For accident prevention, it is better to pay attention to how the snow is falling. Heavy snowfall on top of old snow cannot support its own weight, resulting in a weak-line fracture rather than a weak-layer fracture. Do not ski dangerous slopes based on careless judgement during bad weather with strong winds. Groomed runs are good, but the light is poor and undulations cannot be seen. Do not ski recklessly. This information is issued for the safety of those skiing outside the courses in Niseko. Respect the Niseko Rules.\n\n出典 Source：気象庁 JMA website (www.jma.go.jp/bosai/weather_map/)\n\nこの情報はコース外滑走の安全を保障する物ではありません This information is not to guarantee the safety of out of bounds riding. ニセコルールを守りましょう  Please respect the Niseko Rules. レスキューはコース内が優先されます  Inbounds rescue will be prioritised.  コース外へは自己責任で Step out of bounds at your own risk.\n\nニセコ雪崩調査所       Niseko Avalanche Institute",
+    "niseko_avalanche_bulletin": "ニセコ雪崩情報 第8号\n\nNiseko Avalanche Information No.8\n\nSaturday 19/12/2026 土曜日\n\n山麓-6度降雪10cm視界やや不良　モイワ800m西15m弱い風雪ふきだまり80cm 日本海弁慶岬北西17m/s　神威岬西16m気圧1020hPa　他データなし\n\n朝6時の観測で標高700m以上は弱い吹雪、ふきだまりがゆっくりと発達。標高800m以上の稜線風下側に雪庇が発達し割れやすい。ノール付近のふきだまりは破断面80cmで割れる。風が10m以下に落ち、現在のスラブが圧密安定するまで不用意に刺激しないほうが良い。雪崩リスクはそう高くはない、しかし知識技術を過信せず慎重な行動を。雪は素晴らしく良いがコース外滑走はまだ出来ない。ニセコルールの尊重を。安易にロープを越えて滑ってはならない。コース外には切株や岩が隠れている。笹や木も多い。タランボの藪は顔を傷つける。注意。周辺の山でも無理をしないほうが良い。ようやく冬が来た。良い1日を。\n\nMoiwa base 6am: -6℃, 10cm snowfall, visibility marginal. Moiwa 800m: W15m/s, drifting snow, 80cm wind deposits. Coastal data: Benkei Cape NW17m/s, Kamui Cape W16m/s, 1020hPa. other data n/a.\n\nObservations at 6am showed light blowing snow above 700m with slow wind deposit development. Above 800m, cornices on the leeward side of ridges are easily fracturing. Wind deposits near knolls are fracturing at 80cm. Best not to unnecessarily disturb the snow until the wind drops below 10m/s and the current slab has time to compact and stabilise. Avalanche risk is not particularly high, however do not overestimate your knowledge and skills. Proceed cautiously. The snow is good, but off-piste skiing is still not possible. Respect the Niseko Rules. Do not casually duck ropes to ski. Stumps and rocks are barely hidden off piste. There is also plenty of bamboo and trees out there. Taranbo (spikey) bushes can cut you up. Take care. Also best not to push your limits in the surrounding mountains. Winter has finally arrived. Have a good day.\n\n出典 Source：気象庁 JMA website (www.jma.go.jp/bosai/weather_map/)\n\nこの情報はコース外滑走の安全を保障する物ではありません This information is not to guarantee the safety of out of bounds riding. ニセコルールを守りましょう  Please respect the Niseko Rules. レスキューはコース内が優先されます  Inbounds rescue will be prioritised.  コース外へは自己責任で Step out of bounds at your own risk.\n\nニセコ雪崩調査所       Niseko Avalanche Institute",
     "latest_resort_news": "Daily resort news is currently unavailable."
   },
   "resorts": {
     "Niseko Tokyu Grand Hirafu": {
-      "temp_celsius": -7.7,
-      "24h_snowfall_cm": 3.36,
-      "base_depth_cm": 35,
-      "wind_speed_kmh": 14.9,
-      "visibility_meters": 9700.0,
-      "freezing_level_m": -160.0,
-      "cloud_cover_percent": 78,
-      "uv_index": 0.0,
+      "temp_celsius": -7.5,
+      "24h_snowfall_cm": 3.22,
+      "base_depth_cm": 33,
+      "wind_speed_kmh": 13.2,
+      "visibility_meters": 8320.0,
+      "freezing_level_m": -170.0,
+      "cloud_cover_percent": 90,
+      "uv_index": 0.35,
       "sunrise": "2026-12-19T07:03",
       "sunset": "2026-12-19T16:05"
     },
     "Niseko Moiwa Ski Resort": {
-      "temp_celsius": -7.7,
-      "24h_snowfall_cm": 3.36,
-      "base_depth_cm": 35,
-      "wind_speed_kmh": 14.9,
-      "visibility_meters": 9700.0,
-      "freezing_level_m": -170.0,
-      "cloud_cover_percent": 78,
-      "uv_index": 0.0,
+      "temp_celsius": -7.5,
+      "24h_snowfall_cm": 3.22,
+      "base_depth_cm": 33,
+      "wind_speed_kmh": 13.2,
+      "visibility_meters": 8320.0,
+      "freezing_level_m": -180.0,
+      "cloud_cover_percent": 90,
+      "uv_index": 0.35,
       "sunrise": "2026-12-19T07:03",
       "sunset": "2026-12-19T16:05"
     },
     "Rusutsu Resort": {
-      "temp_celsius": -7.4,
-      "24h_snowfall_cm": 1.75,
-      "base_depth_cm": 21,
-      "wind_speed_kmh": 15.0,
-      "visibility_meters": 12780.0,
-      "freezing_level_m": -150.0,
-      "cloud_cover_percent": 67,
-      "uv_index": 0.0,
+      "temp_celsius": -7.2,
+      "24h_snowfall_cm": 1.96,
+      "base_depth_cm": 20,
+      "wind_speed_kmh": 16.2,
+      "visibility_meters": 12640.0,
+      "freezing_level_m": -170.0,
+      "cloud_cover_percent": 78,
+      "uv_index": 0.4,
       "sunrise": "2026-12-19T07:01",
       "sunset": "2026-12-19T16:04"
     },
     "Kiroro Snow World": {
-      "temp_celsius": -8.7,
-      "24h_snowfall_cm": 1.33,
-      "base_depth_cm": 52,
-      "wind_speed_kmh": 24.5,
-      "visibility_meters": 18460.0,
-      "freezing_level_m": -30.0,
-      "cloud_cover_percent": 51,
-      "uv_index": 0.0,
+      "temp_celsius": -8.9,
+      "24h_snowfall_cm": 1.05,
+      "base_depth_cm": 51,
+      "wind_speed_kmh": 22.5,
+      "visibility_meters": 23880.0,
+      "freezing_level_m": -50.0,
+      "cloud_cover_percent": 56,
+      "uv_index": 0.35,
       "sunrise": "2026-12-19T07:03",
       "sunset": "2026-12-19T16:02"
     },
     "Kamui Ski Links": {
-      "temp_celsius": -7.1,
-      "24h_snowfall_cm": 2.17,
+      "temp_celsius": -7.7,
+      "24h_snowfall_cm": 2.1,
       "base_depth_cm": 13,
-      "wind_speed_kmh": 20.9,
-      "visibility_meters": 8860.0,
-      "freezing_level_m": -270.0,
+      "wind_speed_kmh": 15.2,
+      "visibility_meters": 8640.0,
+      "freezing_level_m": -280.0,
       "cloud_cover_percent": 65,
-      "uv_index": 0.0,
+      "uv_index": 0.45,
       "sunrise": "2026-12-19T07:00",
       "sunset": "2026-12-19T15:55"
     },
     "Furano Ski Resort": {
-      "temp_celsius": -11.9,
+      "temp_celsius": -12.1,
       "24h_snowfall_cm": 4.27,
-      "base_depth_cm": 34,
-      "wind_speed_kmh": 14.6,
-      "visibility_meters": 1220.0,
-      "freezing_level_m": -130.0,
-      "cloud_cover_percent": 95,
-      "uv_index": 0.0,
+      "base_depth_cm": 35,
+      "wind_speed_kmh": 12.4,
+      "visibility_meters": 1440.0,
+      "freezing_level_m": -140.0,
+      "cloud_cover_percent": 94,
+      "uv_index": 0.35,
       "sunrise": "2026-12-19T06:58",
       "sunset": "2026-12-19T15:56"
     },
     "Sapporo Teine": {
-      "temp_celsius": -6.4,
-      "24h_snowfall_cm": 0.28,
-      "base_depth_cm": 36,
-      "wind_speed_kmh": 27.2,
-      "visibility_meters": 24160.0,
-      "freezing_level_m": -160.0,
-      "cloud_cover_percent": 33,
-      "uv_index": 0.0,
+      "temp_celsius": -6.6,
+      "24h_snowfall_cm": 0.21,
+      "base_depth_cm": 33,
+      "wind_speed_kmh": 21.8,
+      "visibility_meters": 27740.0,
+      "freezing_level_m": -180.0,
+      "cloud_cover_percent": 42,
+      "uv_index": 0.45,
       "sunrise": "2026-12-19T07:02",
       "sunset": "2026-12-19T16:01"
     },
     "Sapporo Kokusai": {
-      "temp_celsius": -11.9,
-      "24h_snowfall_cm": 2.52,
+      "temp_celsius": -12.2,
+      "24h_snowfall_cm": 2.31,
       "base_depth_cm": 69,
-      "wind_speed_kmh": 24.8,
-      "visibility_meters": 12160.0,
-      "freezing_level_m": -30.0,
-      "cloud_cover_percent": 77,
-      "uv_index": 0.0,
+      "wind_speed_kmh": 22.5,
+      "visibility_meters": 9620.0,
+      "freezing_level_m": -50.0,
+      "cloud_cover_percent": 82,
+      "uv_index": 0.35,
       "sunrise": "2026-12-19T07:02",
       "sunset": "2026-12-19T16:02"
     }
