@@ -1,13 +1,9 @@
 {
-  "last_updated_utc": "2026-12-23T22:38:23.643113+00:00",
+  "last_updated_utc": "2026-12-24T05:10:27.435479+00:00",
   "currency": {
     "CAD_to_JPY": {
       "latest_rate": 112.48,
       "6_month_history": [
-        {
-          "date": "2026-06-23",
-          "rate": 113.86
-        },
         {
           "date": "2026-06-24",
           "rate": 113.6
@@ -567,10 +563,6 @@
     "USD_to_JPY": {
       "latest_rate": 161.76,
       "6_month_history": [
-        {
-          "date": "2026-06-23",
-          "rate": 161.53
-        },
         {
           "date": "2026-06-24",
           "rate": 161.68
@@ -1145,103 +1137,103 @@
       "magnitude": "7.4",
       "max_seismic_intensity": ""
     },
-    "niseko_avalanche_bulletin": "山麓-5度降雪なく路面凍結　モイワ800m -4.7度 西北西1.1m 視界良　ヒラフ花園-5.5度北東6.1m　見返り800m 温度不明 東2m 降雪なく視界良　日本海弁慶岬西南西3m　神威岬南南西6m気圧1028hPa、\n\n24時間の降雪わずか。現在の積雪表面に12月23日層が作られる見込み。全体の雪崩リスクは低い。鉱山の沢側壁の滑走はこの時期避けるべき。今後の降雪下でスラブが発達すれば滑走刺激で大規模な表層雪崩が起こる危険が高まる。ピットチェックを過信すべきではない。安易すぎる。弱層が確認できなくとも強い風雪下では弱線破断が起こり雪崩れることがある。シューティングクラック、ストームスラブなどの言葉を知っていても、何故そうなるかの理解がなければ事故防止には役立たない。ゲレンデの圧雪は素晴らしく良い。天候急変に注意。ロープをくぐることはここでは強く禁じられている。良い1日を。\n\nMoiwa base -5℃, no snowfall, icy roads. Moiwa 800m: -4.7℃, WNW1.1m/s, good visibility. Hirafu Hanazono: -5.5℃, NE6.1m/s. Mikaeri 800m: temp. n/a, E2m/s, no snowfall and good visibility. Coastal data: Benkei cape WSW3m/s, Kamui cape SSW6m/s, 1028hPa.\n\nVery light snowfall in 24h. The current snow surface will form a 12/23 layer in the future snowpack. The overall avalanche hazard level is low today. It is highly recommended to avoid riding the Kozan no Sawa sidewalls around this time of the season. Large scale surface slab avalanches will be highly likely to occur as the slabs develop in the next storm cycle. Don’t over-rely on pit-checks. That’s too naive. Even if no weak layer shows up, fracture propagation can still occur under heavy wind and snow, triggering an avalanche. Knowing terms like “shooting cracks” or “storm slabs” is useless for accident prevention unless you understand why they happen. Groomed runs are in fantastic shape. Watch out for sudden weather changes. Ducking ropes is strictly prohibited here. Have a nice day.\n\n出典 Source：気象庁 JMA website (www.jma.go.jp/bosai/weather_map/)",
+    "niseko_avalanche_bulletin": "山麓0度風よわく降雪5cm湿雪　モイワ800m-3.6度北西3.1m降雪10cmふきだまりゆっくりと発達視界不良　ヒラフ花園1000m-4.8度西3.3m　日本海弁慶岬北8m　神威岬北西5m気圧1015hPa波高不明\n\n低圧帯の中で気圧傾度緩く風は弱い。標高600mまでは南から暖気が入っているが800m以上は寒気流入、午後にかけて西寄りの風雪が強まる。笹や灌木は埋まっておらずコース外は滑走不適、救助困難のためスキー場からのコース外滑走はできない。\n\n五色温泉を起点としたツアー中の事故が頻発している。警察や消防のヘリコプターはタクシーではない。ニセコに住んでニセコルールの恩恵を受けているにも関わらずこのルールを否定し、自由をはき違えて事故を起こす人たちの常識を疑う。多くの事故は吹雪の中で起こっている。雪の量に関係なく条件が揃えば雪崩は起こる。安易なピットチェックで危険を判断してはならない。学んだ知識を過信してはならない。この情報はニセコを滑るすべての人たちの安全のために出されている。しかし時に無駄に思える。良い1日を。Moiwa base: 0℃, light wind, 5cm snowfall, wet snow. Moiwa 800m: -3.6℃, NW3.1m/s, 10cm new snow, snowdrift slowly developing, poor visibility. Hirafu Hanazono 1000m: -4.8℃, W3.3m/s. Coastal data: Benkei Cape N8m/s, Kamui Cape NW5m/s, 1015hPa.\n\nWe are under a low pressure system with a wide atmospheric gradient and winds are light. Warm air is flowing in from the south up to an elevation of 600 meters, but cold air is flowing in above 800 meters; westerly winds and snow will intensify as the afternoon progresses. Since the bamboo grass and bushes are not buried, off-piste skiing is unsuitable and rescue operations would be difficult; therefore, off-piste skiing from the ski resort is not yet allowed.\n\nAccidents are occurring frequently during tours starting from Goshiki Onsen. Police and fire department helicopters are not taxis. We question the common sense of people who, despite living in Niseko and benefiting from the Niseko Rules, deny these rules, misunderstand what freedom means, and cause accidents. Many accidents occur in blizzards. Avalanches can occur when conditions are met, regardless of the amount of snow. Do not judge danger based on a superficial pit check. Do not overestimate the knowledge you have acquired. This information is provided for the safety of everyone skiing in Niseko. However, at times it feels pointless. Have a great day.\n\n出典 Source：気象庁 JMA website (www.jma.go.jp/bosai/weather_map/)",
     "latest_resort_news": "Daily resort news is currently unavailable."
   },
   "resorts": {
     "Niseko Tokyu Grand Hirafu": {
-      "temp_celsius": -0.2,
-      "24h_snowfall_cm": 3.43,
+      "temp_celsius": -1.7,
+      "24h_snowfall_cm": 3.36,
       "base_depth_cm": 36,
-      "wind_speed_kmh": 7.2,
-      "visibility_meters": 8480.0,
-      "freezing_level_m": 360.0,
-      "cloud_cover_percent": 100,
-      "uv_index": 0.0,
+      "wind_speed_kmh": 11.4,
+      "visibility_meters": 4360.0,
+      "freezing_level_m": 260.0,
+      "cloud_cover_percent": 63,
+      "uv_index": 0.85,
       "sunrise": "2026-12-24T07:06",
       "sunset": "2026-12-24T16:07"
     },
     "Niseko Moiwa Ski Resort": {
-      "temp_celsius": -0.2,
-      "24h_snowfall_cm": 3.43,
+      "temp_celsius": -1.7,
+      "24h_snowfall_cm": 3.36,
       "base_depth_cm": 36,
-      "wind_speed_kmh": 7.2,
-      "visibility_meters": 8480.0,
-      "freezing_level_m": 380.0,
-      "cloud_cover_percent": 100,
-      "uv_index": 0.0,
+      "wind_speed_kmh": 11.4,
+      "visibility_meters": 4360.0,
+      "freezing_level_m": 240.0,
+      "cloud_cover_percent": 63,
+      "uv_index": 0.8,
       "sunrise": "2026-12-24T07:06",
       "sunset": "2026-12-24T16:07"
     },
     "Rusutsu Resort": {
-      "temp_celsius": -0.3,
-      "24h_snowfall_cm": 1.82,
+      "temp_celsius": -2.1,
+      "24h_snowfall_cm": 2.66,
       "base_depth_cm": 23,
-      "wind_speed_kmh": 5.4,
-      "visibility_meters": 2040.0,
-      "freezing_level_m": 370.0,
-      "cloud_cover_percent": 100,
-      "uv_index": 0.0,
+      "wind_speed_kmh": 12.2,
+      "visibility_meters": 7420.0,
+      "freezing_level_m": 310.0,
+      "cloud_cover_percent": 73,
+      "uv_index": 1.0,
       "sunrise": "2026-12-24T07:04",
       "sunset": "2026-12-24T16:07"
     },
     "Kiroro Snow World": {
-      "temp_celsius": -1.9,
-      "24h_snowfall_cm": 4.83,
+      "temp_celsius": -3.4,
+      "24h_snowfall_cm": 3.78,
       "base_depth_cm": 62,
-      "wind_speed_kmh": 9.7,
-      "visibility_meters": 13260.0,
-      "freezing_level_m": 550.0,
-      "cloud_cover_percent": 78,
-      "uv_index": 0.0,
+      "wind_speed_kmh": 14.7,
+      "visibility_meters": 5980.0,
+      "freezing_level_m": 410.0,
+      "cloud_cover_percent": 91,
+      "uv_index": 0.8,
       "sunrise": "2026-12-24T07:05",
       "sunset": "2026-12-24T16:05"
     },
     "Kamui Ski Links": {
-      "temp_celsius": 0.2,
-      "24h_snowfall_cm": 2.31,
+      "temp_celsius": -1.0,
+      "24h_snowfall_cm": 1.75,
       "base_depth_cm": 21,
-      "wind_speed_kmh": 9.2,
-      "visibility_meters": 21040.0,
-      "freezing_level_m": 300.0,
-      "cloud_cover_percent": 99,
-      "uv_index": 0.05,
+      "wind_speed_kmh": 11.9,
+      "visibility_meters": 33680.0,
+      "freezing_level_m": 140.0,
+      "cloud_cover_percent": 38,
+      "uv_index": 1.05,
       "sunrise": "2026-12-24T07:02",
       "sunset": "2026-12-24T15:57"
     },
     "Furano Ski Resort": {
-      "temp_celsius": -2.5,
-      "24h_snowfall_cm": 4.69,
+      "temp_celsius": -4.8,
+      "24h_snowfall_cm": 4.41,
       "base_depth_cm": 36,
-      "wind_speed_kmh": 6.1,
-      "visibility_meters": 2260.0,
-      "freezing_level_m": 450.0,
-      "cloud_cover_percent": 100,
-      "uv_index": 0.05,
+      "wind_speed_kmh": 11.0,
+      "visibility_meters": 9520.0,
+      "freezing_level_m": 290.0,
+      "cloud_cover_percent": 65,
+      "uv_index": 1.0,
       "sunrise": "2026-12-24T07:00",
       "sunset": "2026-12-24T15:59"
     },
     "Sapporo Teine": {
-      "temp_celsius": 1.1,
-      "24h_snowfall_cm": 2.1,
+      "temp_celsius": -1.0,
+      "24h_snowfall_cm": 1.96,
       "base_depth_cm": 34,
-      "wind_speed_kmh": 16.6,
-      "visibility_meters": 10840.0,
-      "freezing_level_m": 400.0,
-      "cloud_cover_percent": 100,
-      "uv_index": 0.0,
+      "wind_speed_kmh": 18.5,
+      "visibility_meters": 6560.0,
+      "freezing_level_m": 230.0,
+      "cloud_cover_percent": 86,
+      "uv_index": 0.9,
       "sunrise": "2026-12-24T07:04",
       "sunset": "2026-12-24T16:04"
     },
     "Sapporo Kokusai": {
-      "temp_celsius": -4.2,
+      "temp_celsius": -5.8,
       "24h_snowfall_cm": 4.48,
       "base_depth_cm": 78,
-      "wind_speed_kmh": 7.1,
-      "visibility_meters": 340.0,
-      "freezing_level_m": 550.0,
-      "cloud_cover_percent": 100,
-      "uv_index": 0.05,
+      "wind_speed_kmh": 11.9,
+      "visibility_meters": 5920.0,
+      "freezing_level_m": 410.0,
+      "cloud_cover_percent": 79,
+      "uv_index": 0.8,
       "sunrise": "2026-12-24T07:05",
       "sunset": "2026-12-24T16:05"
     }
