@@ -1,13 +1,9 @@
 {
-  "last_updated_utc": "2026-12-31T19:44:51.208179+00:00",
+  "last_updated_utc": "2027-01-01T01:14:09.080930+00:00",
   "currency": {
     "CAD_to_JPY": {
       "latest_rate": 112.65,
       "6_month_history": [
-        {
-          "date": "2026-07-01",
-          "rate": 114.39
-        },
         {
           "date": "2026-07-02",
           "rate": 113.68
@@ -563,10 +559,6 @@
     "USD_to_JPY": {
       "latest_rate": 162.6,
       "6_month_history": [
-        {
-          "date": "2026-07-01",
-          "rate": 162.71
-        },
         {
           "date": "2026-07-02",
           "rate": 161.58
@@ -1137,103 +1129,85 @@
       "magnitude": "4.1",
       "max_seismic_intensity": "3"
     },
-    "niseko_avalanche_bulletin": "山麓-12度降雪5cmおだやか視界良　モイワ800m-13.3度東南東2.5mふきだまり発達なく降雪10cm視界良　ヒラフ花園1000m-13.3度東6.4m　日本海弁慶岬南4m　神威岬南南東5m気圧1020hPa海上波高1m、観測とデータの評価、パトロール及び圧雪車報告から午前中の雪崩リスクは低い。\n\n本日ビレッジ水野の沢11番ゲートが開けられる。パトロールの指示に従い谷に入ること。境界のロープを越えてヒラフ側春の滝に入ってはならない。過去に同様のケースで死亡事故が起きている。水野の沢は雪崩コントロールが行われているが春滝はコントロールされていない。これら南に面した崖斜面の谷には常に雪崩の危険がある。一本のトラックが安易な侵入者を増やし事故の遠因となる。特に繰り返し事故を起こしているグループは注意。マークされている。ニセコにはルールがある。ルールの尊重と節度ある活動を。アンヌプリ7番が開けられる。途中のロープを越えてリフト線下の通称えー沢を滑らないこと。6番は時間限定で開けられるが谷が埋まっていないので注意。水は冷たい。レッコやスマホはビーコンの代わりにはならない。そしてビーコンはフアッションではない。このスポーツに安全はない。常に用心を。天候急変に注意。朝のゲレンデは素晴らしく良い。Moiwa base: -12℃, 5cm snowfall, calm, good visibility. Moiwa 800m: -13.3℃, ESE2.5m/s, no snowdrift development, 10cm new snow, good visibility. Hirafu Hanazono 1000m: -13.3℃, E6.4m/s. Coastal data: Benkei Cape S4m/s, Kamui Cape SSE5m/s, 1020hPa, 1.0m waves. Based on observations, data, patrol reports, and snow groomer reports, avalanche risk is low this morning.\n\nGate 11 at Mizuno-no-Sawa in Niseko Village will be open today. Follow patrol instructions when you go out of the gate. DO NOT duck ropes to enter Haru no Taki on the Hirafu side. A fatal accident has occurred because of this in the past. While avalanche control measures are in place in Mizuno-no-Sawa, Haru-taki is not controlled. These south-facing cliff slopes always pose an avalanche risk. A single set of tracks can attract more reckless skiers and lead to accidents. Groups that have repeatedly caused accidents should be especially careful; they have been flagged. Niseko has rules. Please respect the rules and ski responsibly. Annupuri No. 7 will be open. Do not duck ropes to ski, commonly known as “E-Sawa,” beneath the lift line. Gate No. 6 will be open for limited hours, but be careful as the creeks are not filled in. The water is cold. Recco devices and smartphones are no substitute for avalanche beacons. And avalanche beacons are not a fashion statement. There is no such thing as absolute safety in this sport. Always be cautious. Watch for sudden weather changes. The slopes are in fantastic condition this morning.\n\n出典 Source：気象庁 JMA website (www.jma.go.jp/bosai/weather_map/)",
+    "niseko_avalanche_bulletin": "ニセコ雪崩情報 第21号\n\nNiseko Avalanche Information No.21\n\nFriday 01/01/2027 金曜日\n\n山麓-2度降雪8cm湿雪風弱くおだやか　モイワ800m-4.8度北東2m降雪12cmふきだまり発達わずか　ヒラフ花園1000m-5.6度南南西1.1m　日本海弁慶岬北東9m　神威岬島北東2m気圧992hPa波高1.5m\n\n標高と斜面の向きを問わず全体の雪崩リスクは低い。朝のゲレンデは素晴らしく良いが光がなく斜面が見えない。昼前から等圧線が狭まり西寄りの風雪が強まる。6番7番11番12番は午前中開けられる可能性があるがパトロールに従うこと。ビーコン必携。今後山は大荒れとなり標高を問わず雪庇ふきだまりが急激に発達する見込み。発達中の雪庇は崩壊しやすく時に大きな雪崩を誘発する。1965年3月14日日高山脈札内川10の沢の事故はこの状況下で起こっている。山脈主稜線に短時間で発達した10mに及ぶ雪庇の崩壊による雪崩は標高差500m流下距離2000mの規模で流れ、谷底の雪洞にいた6名の命を奪っている。明日以降の状況はこれに近いので注意。悪天候時には雪崩通路となる谷底にいないこと。規模は小さいがニセコでも同様の雪崩が起る危険がある。ガイドやグループリーダーは知識経験を過信しないこと。経験は時に役立たない。山では常に賢明な判断を。謹賀新年。\n\nMoiwa base 6am: -12℃, N6m/s, 20cm snowfall, dry powder. Moiwa 800m: -14.4℃, NNW7.5m/s, gusts to 15m/s. Mikaeri 800m: -13°C, WNW 6.6m/s, drifting snow. Hirafu Hanazono 1000m: -15.9℃, NNE4.8m/s. Coastal data: Benkei Cape NNW16m/s, Kamui Cape NW14m/s, 1024hPa..\n\nAt all elevations and aspects the overall avalanche risk is low. This morning’s conditions on the slopes are excellent, however poor light is making it difficult to see the terrain. From late morning the pressure gradient will tighten, westerly winds will increase with some snowfall. Gates 6, 7, 11, and 12 may open this morning, but you must follow the instructions of the ski patrol. Carrying an avalanche beacon is mandatory. Conditions in the mountains are expected to deteriorate significantly, with cornices and wind-drifted snow accumulating rapidly at all elevations. The developing cornices will be highly unstable and can trigger large avalanches. The accident that occurred on March 14, 1965, at “No. 10 Sawa” (the 10th tributary) of the Satsunai River in the Hidaka Mountains took place under similar conditions. A massive avalanche—triggered by the collapse of a 10-meter-long cornice that had formed rapidly along the main ridgeline—descended 500 vertical meters and traveled 2,000 meters and claimed the lives of six people who were sheltering in a snow cave on the valley floor. Exercise extreme caution, as conditions in the coming days may mirror this scenario. In poor weather, avoid valley floors, which often serve as natural avalanche paths. Even in Niseko, there is a risk of similar, albeit smaller-scale, avalanches. Guides and group leaders should not over-rely on their own knowledge or experience; sometimes, past experience may prove insufficient. Always make prudent decisions in the mountains. Happy New Year.\n\n出典 Source：気象庁 JMA website (www.jma.go.jp/bosai/weather_map/)\n\nこの情報はコース外滑走の安全を保障する物ではありません This information is not to guarantee the safety of out of bounds riding. ニセコルールを守りましょう  Please respect the Niseko Rules. レスキューはコース内が優先されます  Inbounds rescue will be prioritised.  コース外へは自己責任で Step out of bounds at your own risk.\n\nニセコ雪崩調査所       Niseko Avalanche Institute",
     "latest_resort_news": "Daily resort news is currently unavailable."
   },
   "resorts": {
     "Niseko Tokyu Grand Hirafu": {
-      "temp_celsius": -2.1,
-      "24h_snowfall_cm": 10.78,
+      "temp_celsius": -3.0,
+      "24h_snowfall_cm": 12.74,
       "base_depth_cm": 91,
-      "wind_speed_kmh": 3.5,
-      "visibility_meters": 1880.0,
-      "freezing_level_m": 290.0,
+      "wind_speed_kmh": 16.5,
+      "visibility_meters": 3400.0,
+      "freezing_level_m": 180.0,
       "cloud_cover_percent": 100,
-      "uv_index": 0.0,
+      "uv_index": 1.25,
       "sunrise": "2027-01-01T07:08",
       "sunset": "2027-01-01T16:13"
     },
     "Niseko Moiwa Ski Resort": {
-      "temp_celsius": -2.1,
-      "24h_snowfall_cm": 10.78,
+      "temp_celsius": -3.0,
+      "24h_snowfall_cm": 12.74,
       "base_depth_cm": 91,
-      "wind_speed_kmh": 3.5,
-      "visibility_meters": 1880.0,
-      "freezing_level_m": 230.0,
+      "wind_speed_kmh": 16.5,
+      "visibility_meters": 3400.0,
+      "freezing_level_m": 110.0,
       "cloud_cover_percent": 100,
-      "uv_index": 0.0,
+      "uv_index": 1.3,
       "sunrise": "2027-01-01T07:08",
       "sunset": "2027-01-01T16:13"
     },
     "Rusutsu Resort": {
-      "temp_celsius": -1.1,
-      "24h_snowfall_cm": 7.84,
-      "base_depth_cm": 58,
-      "wind_speed_kmh": 6.6,
-      "visibility_meters": 1720.0,
-      "freezing_level_m": 430.0,
-      "cloud_cover_percent": 100,
-      "uv_index": 0.0,
-      "sunrise": "2027-01-01T07:06",
-      "sunset": "2027-01-01T16:12"
+      "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=10)"
     },
     "Kiroro Snow World": {
-      "temp_celsius": -3.0,
-      "24h_snowfall_cm": 12.46,
-      "base_depth_cm": 120,
-      "wind_speed_kmh": 7.6,
-      "visibility_meters": 720.0,
-      "freezing_level_m": 520.0,
-      "cloud_cover_percent": 100,
-      "uv_index": 0.0,
-      "sunrise": "2027-01-01T07:07",
-      "sunset": "2027-01-01T16:10"
+      "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=10)"
     },
     "Kamui Ski Links": {
-      "temp_celsius": -3.5,
-      "24h_snowfall_cm": 6.72,
-      "base_depth_cm": 45,
-      "wind_speed_kmh": 3.1,
-      "visibility_meters": 5280.0,
-      "freezing_level_m": -180.0,
+      "temp_celsius": -2.9,
+      "24h_snowfall_cm": 7.21,
+      "base_depth_cm": 49,
+      "wind_speed_kmh": 4.6,
+      "visibility_meters": 2460.0,
+      "freezing_level_m": -10.0,
       "cloud_cover_percent": 100,
-      "uv_index": 0.0,
+      "uv_index": 1.25,
       "sunrise": "2027-01-01T07:04",
       "sunset": "2027-01-01T16:03"
     },
     "Furano Ski Resort": {
-      "temp_celsius": -6.7,
-      "24h_snowfall_cm": 7.63,
-      "base_depth_cm": 60,
-      "wind_speed_kmh": 9.4,
-      "visibility_meters": 8260.0,
-      "freezing_level_m": 180.0,
+      "temp_celsius": -3.1,
+      "24h_snowfall_cm": 7.21,
+      "base_depth_cm": 62,
+      "wind_speed_kmh": 3.9,
+      "visibility_meters": 5960.0,
+      "freezing_level_m": 300.0,
       "cloud_cover_percent": 100,
-      "uv_index": 0.0,
+      "uv_index": 1.3,
       "sunrise": "2027-01-01T07:02",
       "sunset": "2027-01-01T16:05"
     },
     "Sapporo Teine": {
-      "temp_celsius": -0.4,
-      "24h_snowfall_cm": 9.87,
-      "base_depth_cm": 75,
-      "wind_speed_kmh": 15.3,
-      "visibility_meters": 1340.0,
-      "freezing_level_m": 260.0,
+      "temp_celsius": -1.5,
+      "24h_snowfall_cm": 9.73,
+      "base_depth_cm": 77,
+      "wind_speed_kmh": 26.1,
+      "visibility_meters": 2820.0,
+      "freezing_level_m": 160.0,
       "cloud_cover_percent": 100,
-      "uv_index": 0.0,
+      "uv_index": 1.15,
       "sunrise": "2027-01-01T07:06",
       "sunset": "2027-01-01T16:09"
     },
     "Sapporo Kokusai": {
-      "temp_celsius": -4.9,
-      "24h_snowfall_cm": 12.18,
-      "base_depth_cm": 120,
-      "wind_speed_kmh": 5.6,
-      "visibility_meters": 680.0,
-      "freezing_level_m": 520.0,
+      "temp_celsius": -6.9,
+      "24h_snowfall_cm": 12.53,
+      "base_depth_cm": 124,
+      "wind_speed_kmh": 13.0,
+      "visibility_meters": 1200.0,
+      "freezing_level_m": 380.0,
       "cloud_cover_percent": 100,
-      "uv_index": 0.0,
+      "uv_index": 0.95,
       "sunrise": "2027-01-01T07:07",
       "sunset": "2027-01-01T16:11"
     }
